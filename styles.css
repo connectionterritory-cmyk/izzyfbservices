@@ -2310,3 +2310,18 @@ button { font: inherit; border: none; background: none; cursor: pointer; }
   .community-banner__inner { grid-template-columns: 1fr; gap: 2rem; }
   .community-banner__stats { grid-template-columns: 1fr 1fr; }
 }
+
+/* Keep the expanded Academy navigation readable on tablet and desktop. */
+@media (min-width:1181px) {
+  .nav__list { gap: .12rem; }
+  .nav__link { padding: .5rem .62rem; font-size: .82rem; }
+}
+@media (min-width:769px) and (max-width:1180px) {
+  .nav { position:fixed; top:var(--header-h); left:0; right:0; max-height:calc(100dvh - var(--header-h)); overflow-y:auto; background:rgba(10,25,47,.98); padding:1rem 1.5rem; transform:translateY(-120%); visibility:hidden; opacity:0; transition:transform var(--transition),opacity var(--transition),visibility var(--transition); }
+  .nav.open { transform:translateY(0); visibility:visible; opacity:1; }
+  .nav__list { flex-direction:column; gap:.35rem; }
+  .nav__list li { width:100%; }
+  .nav__link { display:block; width:100%; text-align:center; padding:.65rem 1rem; font-size:1rem; }
+  .nav-toggle { display:flex; }
+  .lang-switch { margin-left:auto; }
+}
