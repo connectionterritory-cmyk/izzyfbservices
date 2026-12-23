@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="IZZY Academy: preparación bilingüe para el examen de seguros Property &amp; Casualty de California.">
+  <meta name="theme-color" content="#0b1f3a">
+  <link rel="canonical" href="https://www.izzyfbservices.com/academy/">
+  <link rel="icon" href="../assets/izzy-eagle-logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <title>IZZY Academy | Preparación de licencias de seguros</title>
+  <style>
+    .academy-page { background:#f3f7f9; min-height:100vh; }
+    .academy-header { background:#0b1f3a; color:white; }
+    .academy-header__inner { min-height:80px; display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; padding-block:.75rem; }
+    .academy-header .logo__text { white-space:normal; }
+    .academy-header nav { display:flex; align-items:center; gap:1rem; flex-wrap:wrap; }
+    .academy-home { font-size:.875rem; font-weight:700; }
+    .academy-hero { background:linear-gradient(125deg,#081b34,#123c57); color:#fff; padding:clamp(3rem,7vw,6rem) 0; }
+    .academy-hero__grid { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:clamp(1.5rem,5vw,4rem); align-items:center; }
+    .academy-hero h1 { font-family:var(--font-display); font-size:clamp(2.5rem,5vw,4.5rem); line-height:1.05; letter-spacing:-.045em; margin-bottom:1rem; }
+    .academy-hero p { font-size:clamp(1rem,2vw,1.15rem); color:#e1eaf4; max-width:37rem; }
+    .academy-cta { display:inline-flex; align-items:center; justify-content:center; padding:.9rem 1.4rem; color:white; background:#0f766e; border-radius:10px; font-weight:800; text-align:center; line-height:1.35; }
+    .academy-cta:hover { background:#115e59; }
+    .academy-hero .academy-cta { margin-top:1.6rem; }
+    .academy-note { display:block; margin-top:.8rem; color:#c9d7e5; font-size:.86rem; }
+    .academy-hero img { width:100%; height:clamp(230px,32vw,400px); object-fit:cover; border-radius:22px; box-shadow:0 18px 50px #0004; }
+    .academy-courses { padding:clamp(2rem,5vw,4rem) 0; }
+    .academy-courses h2 { font-family:var(--font-display); color:#0b1f3a; font-size:clamp(1.7rem,3vw,2.4rem); margin-bottom:1.1rem; letter-spacing:-.035em; }
+    .academy-course { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr); gap:2rem; padding:clamp(1.25rem,4vw,2.4rem); border:1px solid #d8e2ec; background:#fff; border-radius:20px; box-shadow:0 8px 30px #0b1f3a0c; }
+    .academy-course__label { font-size:.78rem; font-weight:800; color:#0f766e; letter-spacing:.06em; text-transform:uppercase; }
+    .academy-course h3 { font-family:var(--font-display); color:#0b1f3a; font-size:clamp(1.55rem,3vw,2.2rem); line-height:1.15; margin:.45rem 0 .8rem; letter-spacing:-.035em; }
+    .academy-course p { color:#4b5f79; max-width:40rem; }
+    .academy-course .academy-cta { margin-top:1.25rem; }
+    .academy-course ul { list-style:none; display:grid; gap:.6rem; align-content:start; }
+    .academy-course li { background:#f3f7f9; border-radius:9px; padding:.75rem .95rem; font-weight:600; color:#24364c; font-size:.94rem; }
+    .academy-footer { border-top:1px solid #d8e2ec; padding:1.5rem 0 2rem; color:#4b5f79; font-size:.82rem; }
+    .academy-footer a { display:inline-block; color:#0f766e; font-weight:700; margin-top:.7rem; text-decoration:underline; }
+    .academy-page a:focus-visible, .academy-page button:focus-visible { outline:3px solid #5eead4; outline-offset:4px; }
+    @media (max-width:760px) {
+      .academy-hero__grid,.academy-course { grid-template-columns:1fr; }
+      .academy-header__inner { gap:.65rem; }
+      .academy-header .logo__text { font-size:.95rem; }
+      .academy-hero img { height:clamp(190px,56vw,330px); }
+      .academy-cta { width:100%; }
+    }
+    @media (prefers-reduced-motion:reduce) { html {scroll-behavior:auto;} }
+  </style>
+</head>
+<body class="academy-page">
+  <header class="academy-header">
+    <div class="container academy-header__inner">
+      <a href="../" class="logo">
+        <span class="logo__mark"><img src="../assets/izzy-eagle-logo.png" alt="" width="42" height="42"></span>
+        <span class="logo__text">IZZY <em>Academy</em></span>
+      </a>
+      <nav aria-label="Navegación / Navigation">
+        <a href="../" class="academy-home" data-en="Main website">Sitio principal</a>
+        <div class="lang-switch" aria-label="Idioma / Language">
+          <button class="lang-switch__btn is-active" type="button" data-academy-lang="es" aria-pressed="true">ES</button>
+          <button class="lang-switch__btn" type="button" data-academy-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="academy-hero">
+      <div class="container academy-hero__grid">
+        <div>
+          <h1 data-en="Build your insurance career.">Prepárate para tu carrera en seguros.</h1>
+          <p data-en="Study in English and Spanish, practice exam-style questions, and track your progress through IZZY's professional learning portal.">Estudia en inglés y español, practica con preguntas tipo examen y sigue tu progreso en el portal de formación profesional de IZZY.</p>
+          <a class="academy-cta" href="https://izzy-pnc-cram-trainer.vercel.app/" data-en="Enter IZZY Academy">Entrar a IZZY Academy</a>
+          <span class="academy-note" data-en="Sign in with your existing student account.">Inicia sesión con tu cuenta de estudiante existente.</span>
+        </div>
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Personas estudiando y revisando material de trabajo" width="1000" height="670">
+      </div>
+    </section>
+    <section class="academy-courses" id="courses">
+      <div class="container">
+        <h2 data-en="Featured program">Programa destacado</h2>
+        <article class="academy-course">
+          <div>
+            <span class="academy-course__label" data-en="California insurance exam preparation">Preparación para el examen de California</span>
+            <h3>Property &amp; Casualty (P&amp;C)</h3>
+            <p data-en="Prepare for the California Property &amp; Casualty insurance licensing exam with guided study, practice and personalized progress tracking.">Prepárate para el examen de licencia de seguros Property &amp; Casualty de California con estudio guiado, práctica y seguimiento de tu progreso.</p>
+            <a class="academy-cta" href="https://izzy-pnc-cram-trainer.vercel.app/" data-en="Sign in to study P&amp;C">Iniciar sesión para estudiar P&amp;C</a>
+          </div>
+          <ul>
+            <li data-en="19 study topics">19 temas de estudio</li>
+            <li data-en="Flashcards and practice questions">Flashcards y preguntas de práctica</li>
+            <li data-en="Timed exam simulator">Simulador de examen cronometrado</li>
+            <li data-en="Review errors and track mastery">Revisión de errores y dominio por tema</li>
+            <li data-en="7-day intensive study plan">Plan intensivo de estudio de 7 días</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="academy-footer">
+    <div class="container">
+      <p data-en="Independent exam preparation. IZZY Academy is not affiliated with the California Department of Insurance or its exam provider. Exam results are not guaranteed.">Preparación independiente para el examen. IZZY Academy no está afiliada al Departamento de Seguros de California ni a su proveedor de exámenes. No se garantizan resultados.</p>
+      <a href="../" data-en="IZZY Financial &amp; Business Services">IZZY Financial &amp; Business Services</a>
+    </div>
+  </footer>
+  <script>
+    (() => {
+      const localized = Array.from(document.querySelectorAll('[data-en]'));
+      const spanish = localized.map(el => el.textContent);
+      const buttons = Array.from(document.querySelectorAll('[data-academy-lang]'));
+      function setLanguage(lang) {
+        const english = lang === 'en';
+        document.documentElement.lang = english ? 'en' : 'es';
+        document.title = english ? 'IZZY Academy | Insurance exam preparation' : 'IZZY Academy | Preparación de licencias de seguros';
+        localized.forEach((el, index) => { el.textContent = english ? el.dataset.en : spanish[index]; });
+        buttons.forEach(btn => {
+          const active = btn.dataset.academyLang === lang;
+          btn.setAttribute('aria-pressed', String(active));
+          btn.classList.toggle('is-active', active);
+        });
+        try { localStorage.setItem('izzy_lang', lang); } catch (_) {}
+      }
+      buttons.forEach(btn => btn.addEventListener('click', () => setLanguage(btn.dataset.academyLang)));
+      let initial = 'es';
+      try { if (localStorage.getItem('izzy_lang') === 'en') initial = 'en'; } catch (_) {}
+      setLanguage(initial);
+    })();
+  </script>
+</body>
+</html>
